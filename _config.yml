@@ -40,6 +40,25 @@ social:
 markdown: kramdown
 permalink: pretty
 
+# Generates /sitemap.xml and /robots.txt so search engines can find every page.
+plugins:
+  - jekyll-sitemap
+
+# Keep redirect stubs (noindex) out of the sitemap.
+defaults:
+  - scope:
+      path: "redirects"
+    values:
+      sitemap: false
+  - scope:
+      path: "guides/bat-survey-examples"
+    values:
+      sitemap: false
+  - scope:
+      path: "output"
+    values:
+      sitemap: false
+
 # The URL for the staticman API bridge endpoint
 # You will want to modify some of the values:
 #  ${github-username}: the username of the account with which you publish your blog
