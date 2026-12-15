@@ -10,13 +10,17 @@ layout: site
       <h1 id="analysis-title">Reflex Flight</h1>
     </div>
     <div class="analysis-hero__intro">
-      <h2>Coming January 2027</h2>
-      <p>Spot brief movements in infrared and thermal bat footage with timestamped 15-second summaries. Analyse videos on your Windows computer or upload them to the cloud.</p>
-      <a href="#service-overview">Explore Reflex Flight <span aria-hidden="true">↓</span></a>
+      <p class="analysis-status"><span class="analysis-status__dot" aria-hidden="true"></span>Web app now live</p>
+      <h2>Upload your footage today</h2>
+      <p>Turn existing infrared or thermal video into timestamped motion-summary images, so you can go straight to the sections that need closer review.</p>
+      <div class="analysis-hero__actions">
+        <a class="analysis-button" href="https://app.reflexcameras.co.uk">Open the web app <span aria-hidden="true">↗</span></a>
+        <a href="#service-overview">Explore Reflex Flight <span aria-hidden="true">↓</span></a>
+      </div>
     </div>
     <dl class="analysis-facts" aria-label="Reflex Flight at a glance">
-      <div><dt>Cloud app</dt><dd>£8 <span>/ hour of footage</span></dd></div>
-      <div><dt>Windows desktop app</dt><dd>£250 <span>/ year for 1 computer</span></dd><dd>£800 <span>/ year for 5 computers</span></dd></div>
+      <div class="is-live"><dt>Web app <span class="analysis-tag analysis-tag--live">Live now</span></dt><dd>£8 <span>/ hour of footage</span></dd></div>
+      <div class="is-soon"><dt>Windows desktop app <span class="analysis-tag">Coming soon</span></dt><dd>£250 <span>/ year for 1 computer</span></dd><dd>£800 <span>/ year for 5 computers</span></dd></div>
       <div><dt>Output</dt><dd>15 sec <span>summary images</span></dd></div>
     </dl>
   </section>
@@ -32,6 +36,7 @@ layout: site
         <a href="#instructions"><span>05</span> Instructions</a>
         <a href="#faqs"><span>06</span> FAQs</a>
       </nav>
+      <a class="analysis-toc__app" href="https://app.reflexcameras.co.uk">Open the web app ↗</a>
       <a class="analysis-toc__contact" href="{{ '/#contact' | relative_url }}">Ask about Reflex Flight ↗</a>
     </aside>
 
@@ -40,11 +45,14 @@ layout: site
 
       <aside class="analysis-contact">
         <div>
-          <p class="field-code">COMING JANUARY 2027</p>
+          <p class="field-code">WEB APP NOW LIVE / DESKTOP APP COMING SOON</p>
           <h2>Questions about Reflex Flight?</h2>
-          <p>Get in touch for help choosing between the Windows desktop app and the cloud app.</p>
+          <p>Start processing footage in the web app today, or get in touch about the Windows desktop app, which follows shortly.</p>
         </div>
-        <a href="{{ '/#contact' | relative_url }}">Contact Reflex <span aria-hidden="true">↗</span></a>
+        <div class="analysis-contact__actions">
+          <a href="https://app.reflexcameras.co.uk">Open the web app <span aria-hidden="true">↗</span></a>
+          <a href="{{ '/#contact' | relative_url }}">Contact Reflex <span aria-hidden="true">↗</span></a>
+        </div>
       </aside>
     </article>
   </div>

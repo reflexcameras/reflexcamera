@@ -1,7 +1,7 @@
 ---
 layout: minimal-rma
 title: "Reflex Flight | Bat survey video analysis"
-description: "Coming January 2027. Reflex Flight processes infrared and thermal bat footage, creating timestamped summary images that make important activity fast to find and verify. Choose the Windows desktop app from £250 a year or the cloud app at £8 per hour of footage."
+description: "The Reflex Flight web app is now live at app.reflexcameras.co.uk. Process infrared and thermal bat footage into timestamped summary images that make important activity fast to find and verify, for £8 per hour of footage. Windows desktop app to follow shortly."
 body_class: "concept-three concept-four concept-five concept-six analysis-page"
 concept: 6
 stylesheet: "/assets/css/concept-three.css"
@@ -11,7 +11,7 @@ theme_color: "#071013"
 permalink: /video-motion-analysis-service/
 ---
 
-**Reflex Flight** is a specialised video processing programme designed to significantly reduce the time required to analyse any bat infrared (IR) or thermal footage. The programme creates a series of timestamped JPEG images. Each image summarises all movement detected within a 15-second segment of video, helping you quickly identify when and where bat activity occurs. From January 2027, you can download the Windows desktop app or use Reflex Flight online.
+**Reflex Flight** is a specialised video processing programme designed to significantly reduce the time required to analyse any bat infrared (IR) or thermal footage. The programme creates a series of timestamped JPEG images. Each image summarises all movement detected within a 15-second segment of video, helping you quickly identify when and where bat activity occurs. The Reflex Flight web app is now live at [app.reflexcameras.co.uk](https://app.reflexcameras.co.uk), and the Windows desktop app will follow shortly.
 
 ### Significant Time Savings
 
@@ -36,8 +36,8 @@ The timestamped JPEG images correspond directly to the original video, allowing 
 
 ### Pricing
 
-* **Windows desktop app** — £250 a year for one computer or £800 a year for five computers. Process footage locally without uploading your videos.
-* **Cloud app** — £8 per hour of footage processed. Upload your videos and run the analysis online.
+* **Web app — live now** — £8 per hour of footage processed. Upload your videos and run the analysis online at [app.reflexcameras.co.uk](https://app.reflexcameras.co.uk).
+* **Windows desktop app — coming soon** — £250 a year for one computer or £800 a year for five computers. Process footage locally without uploading your videos.
 
 ### Example Results
 
@@ -166,7 +166,7 @@ This demonstrates the system’s high motion sensitivity and ability to distingu
 ## How the service works
 
 <ol class="structured-numbered-list">
-  <li><span><strong>Choose how to process your footage.</strong> Open your videos locally in the Windows desktop app with an annual subscription, or upload them to the cloud app and pay by the hour of footage.</span></li>
+  <li><span><strong>Choose how to process your footage.</strong> Upload your videos to the <a href="https://app.reflexcameras.co.uk">web app</a> and pay by the hour of footage. When the Windows desktop app is released, you will also be able to process videos locally with an annual subscription.</span></li>
   <li><span><strong>Set up motion detection.</strong> Select the area of the image to analyse, adjust the sensitivity and start processing.</span></li>
   <li><span><strong>Review the summaries.</strong> Scan the timestamped images for movement around potential roosts. For a second view, run Flight Paths to see routes and directions of travel.</span></li>
   <li><span><strong>Verify each event.</strong> Use the timestamp to replay the relevant section of the original video and confirm what you saw.</span></li>
@@ -212,7 +212,7 @@ It has consistently demonstrated reliable detection of bat movements, including 
 
 **How much does a two-hour survey cost to process?**
 
-Two hours of footage cost £16 to process in the cloud app. With the Windows desktop app, processing is included in your annual subscription.
+Two hours of footage cost £16 to process in the web app. With the Windows desktop app (coming soon), processing will be included in your annual subscription.
 
 **What resolution should I record in?**
 
