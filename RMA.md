@@ -1,7 +1,7 @@
 ---
 layout: minimal-rma
-title: "Footage Motion Analysis Service"
-description: "Motion analysis for infrared and thermal bat footage, with timestamped summary images that make important activity faster to find and verify."
+title: "Reflex Flight | Bat survey video analysis"
+description: "Coming January 2027. Reflex Flight processes infrared and thermal bat footage, creating timestamped summary images that make important activity fast to find and verify. Choose the Windows desktop app from £250 a year or the cloud app at £8 per hour of footage."
 body_class: "concept-three concept-four concept-five concept-six analysis-page"
 concept: 6
 stylesheet: "/assets/css/concept-three.css"
@@ -11,9 +11,7 @@ theme_color: "#071013"
 permalink: /video-motion-analysis-service/
 ---
 
-**Reflex Cameras \- Footage Motion Analysis Service** is a specialised video processing service designed to significantly reduce the time required to analyse any bat infrared (IR) or thermal footage.
-
-Once we’ve received your videos, we’ll process them and create a series of timestamped JPEG images. Each image summarises all movement detected within a 15-second segment of video, helping you quickly identify when and where bat activity occurs.
+**Reflex Flight** is a specialised video processing programme designed to significantly reduce the time required to analyse any bat infrared (IR) or thermal footage. The programme creates a series of timestamped JPEG images. Each image summarises all movement detected within a 15-second segment of video, helping you quickly identify when and where bat activity occurs. From January 2027, you can download the Windows desktop app or use Reflex Flight online.
 
 ### Significant Time Savings
 
@@ -35,30 +33,15 @@ You remain in charge of interpreting the results.
 
 The timestamped JPEG images correspond directly to the original video, allowing you to quickly navigate to the relevant sections and verify motion events for yourself.
 
-### Advantages over Cloud-Based Services
-
-Our service runs locally, meaning **no time wasted keeping track and uploading gigabytes of footage to the cloud**.
-
-Uploading large video files can be slow, unreliable, and can even disrupt your internet connection for days. We’ve tested this firsthand and know how impractical it can be when dealing with multiple large files.
-
-Instead, we offer flexible, practical options:
-
-* **Upload smaller batches** of video to Google Drive (works well for smaller projects).  
-* **Courier your data** on a backed-up hard drive for large projects \- we’ll cover the return shipping cost for datasets over 10 GB.
 
 ### Pricing
 
-**£8 per hour of footage processed**
-
-This method delivers a reliable, efficient, and verifiable approach to bat activity detection - supporting ecologists and consultants in achieving accurate, defensible results with reduced processing time.
-
-<!-- ### Reviews
-
-For a real world review, do catch up with Tim Rickard or Caleb Fry as they have been using the outputs on Byfleet and SJM and have found several emergences. -->
+* **Windows desktop app** — £250 a year for one computer or £800 a year for five computers. Process footage locally without uploading your videos.
+* **Cloud app** — £8 per hour of footage processed. Upload your videos and run the analysis online.
 
 ### Example Results
 
-The following examples illustrate the type of outputs produced by the Reflex Motion Analysis system. Each sequence of summary images highlights movement detected within the analysed video segments.
+The following examples illustrate the type of outputs produced by the Reflex Flight. Each sequence of summary images highlights movement detected within the analysed video segments.
 
 #### Example 1: Thermal Camera Detection
 
@@ -182,21 +165,10 @@ This demonstrates the system’s high motion sensitivity and ability to distingu
 
 ## How the service works
 
-Contact us via the <a href="/#contact">contact</a> form on our webpage and provide an estimate of the total size of all video files (in GB). A rough estimate \- such as the total used space occupied by video files on your drive \- is sufficient.
-
-**For small projects** \- Upload your files to **Google Drive** using the link we provide.
-
-**For larger projects** \- **Courier your hard drive** containing a **backed-up copy** of your data to our processing address (details will be provided after submission).
-
-Upon receipt, we will run automated software to retrieve each video duration and compile a summary spreadsheet showing the total hours processed.
-
-We will provide a quote based on the spreadsheet and number of hours of footage on the hard drive. 
-
-If the quote is accepted, we will proceed with the analysis within the agreed timescale (typically **1–2 days**). 
-
-An invoice will be issued following completion of the analysis.
-
-Payment can be made securely via a **Stripe payment link**, which supports **Apple Pay, debit, and credit cards**.
+1. **Choose how to process your footage.** Open your videos locally in the Windows desktop app with an annual subscription, or upload them to the cloud app and pay by the hour of footage.
+2. **Set up motion detection.** Select the area of the image to analyse, adjust the sensitivity and start processing.
+3. **Review the summaries.** Scan the timestamped images for movement around potential roosts. For a second view, run Flight Paths to see routes and directions of travel.
+4. **Verify each event.** Use the timestamp to replay the relevant section of the original video and confirm what you saw.
 
 ## Instructions
 
@@ -219,7 +191,7 @@ With practice, you'll start to recognise these patterns more easily.
 
 When you spot a bat-like trail, it's best to review the corresponding 15 seconds of video using VLC Player.
 
-Enabling motion detection can help but its not always reliable. Go to Tools → Effects and Filters → Video Effects, then tick Motion Detect. This will highlight motion with white boxes.
+Enabling motion detection can help but it’s not always reliable. Go to Tools → Effects and Filters → Video Effects, then tick Motion Detect. This will highlight motion with white boxes.
 
 Use the ‘E’ key to step through frames one by one for detailed inspection.
 
@@ -236,11 +208,9 @@ Yes. The system has been tested in real-world scenarios, including for thermal a
 
 It has consistently demonstrated reliable detection of bat movements, including emergence events, re-entries and flight lines.
 
-**If we have multiple projects on the same hard drive, can you split the cost?**
+**How much does a two-hour survey cost to process?**
 
-Yes. We can split invoices and payments for different projects stored on the same hard drive.
-
-To ensure this, please save the videos for each project in clearly labelled separate folders, and let us know before analysis begins so we can allocate costs accordingly.
+Two hours of footage cost £16 to process in the cloud app. With the Windows desktop app, processing is included in your annual subscription.
 
 **What resolution should I record in?**
 

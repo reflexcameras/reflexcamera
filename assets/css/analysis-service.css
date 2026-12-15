@@ -119,6 +119,13 @@
   letter-spacing: -0.055em;
 }
 
+.analysis-page .analysis-facts dd + dd {
+  display: block;
+  margin-top: 7px;
+  line-height: 1.3;
+  margin-top: 14px;
+}
+
 .analysis-page .analysis-facts dd span {
   color: #c3cecc;
   font-size: clamp(0.76rem, 1.1vw, 1rem);
