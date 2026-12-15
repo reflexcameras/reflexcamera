@@ -165,10 +165,12 @@ This demonstrates the system’s high motion sensitivity and ability to distingu
 
 ## How the service works
 
-1. **Choose how to process your footage.** Open your videos locally in the Windows desktop app with an annual subscription, or upload them to the cloud app and pay by the hour of footage.
-2. **Set up motion detection.** Select the area of the image to analyse, adjust the sensitivity and start processing.
-3. **Review the summaries.** Scan the timestamped images for movement around potential roosts. For a second view, run Flight Paths to see routes and directions of travel.
-4. **Verify each event.** Use the timestamp to replay the relevant section of the original video and confirm what you saw.
+<ol class="structured-numbered-list">
+  <li><span><strong>Choose how to process your footage.</strong> Open your videos locally in the Windows desktop app with an annual subscription, or upload them to the cloud app and pay by the hour of footage.</span></li>
+  <li><span><strong>Set up motion detection.</strong> Select the area of the image to analyse, adjust the sensitivity and start processing.</span></li>
+  <li><span><strong>Review the summaries.</strong> Scan the timestamped images for movement around potential roosts. For a second view, run Flight Paths to see routes and directions of travel.</span></li>
+  <li><span><strong>Verify each event.</strong> Use the timestamp to replay the relevant section of the original video and confirm what you saw.</span></li>
+</ol>
 
 ## Instructions
 

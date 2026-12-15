@@ -2270,7 +2270,8 @@ html.concept-six-document {
   color: #071013;
 }
 
-.structured-guide-page .structured-numbered-list {
+.structured-guide-page .structured-numbered-list,
+.analysis-page .structured-numbered-list {
   display: grid;
   gap: 1px;
   margin: 26px 0 !important;
@@ -2280,7 +2281,8 @@ html.concept-six-document {
   list-style: none;
 }
 
-.structured-guide-page .structured-numbered-list > li {
+.structured-guide-page .structured-numbered-list > li,
+.analysis-page .structured-numbered-list > li {
   counter-increment: field-step;
   display: grid;
   grid-template-columns: 42px minmax(0, 1fr);
@@ -2290,7 +2292,8 @@ html.concept-six-document {
   background: #f4f7f4;
 }
 
-.structured-guide-page .structured-numbered-list > li::before {
+.structured-guide-page .structured-numbered-list > li::before,
+.analysis-page .structured-numbered-list > li::before {
   content: counter(field-step, decimal-leading-zero);
   color: #ac145f;
   font: 850 0.7rem/1.6 ui-monospace, SFMono-Regular, Menlo, monospace;

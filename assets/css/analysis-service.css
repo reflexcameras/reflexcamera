@@ -203,6 +203,7 @@
 }
 
 .analysis-page .analysis-article > p,
+.analysis-page .analysis-article > ol,
 .analysis-page .analysis-article > ul {
   max-width: 850px;
   font-size: 1.02rem;
