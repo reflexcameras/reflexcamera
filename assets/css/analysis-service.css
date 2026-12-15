@@ -120,13 +120,13 @@
 }
 
 .analysis-page .analysis-facts dd + dd {
-  display: block;
-  margin-top: 7px;
-  line-height: 1.3;
   margin-top: 14px;
 }
 
 .analysis-page .analysis-facts dd span {
+  display: block;
+  margin-top: 7px;
+  line-height: 1.3;
   color: #c3cecc;
   font-size: clamp(0.76rem, 1.1vw, 1rem);
   font-weight: 700;
@@ -474,11 +474,6 @@
   .analysis-page .analysis-media-grid,
   .analysis-page .analysis-contact {
     grid-template-columns: 1fr;
-  }
-
-  .analysis-page .analysis-facts dd span {
-    display: block;
-    margin-top: 7px;
   }
 
   .analysis-page .analysis-layout {
