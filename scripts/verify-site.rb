@@ -1,7 +1,7 @@
 require 'nokogiri'
 require 'uri'
 root = File.expand_path(ARGV.fetch(0, '_site'), File.expand_path('..', __dir__))
-pages = ['index.html', 'privacy/index.html', 'video-motion-analysis-service/index.html'] + Dir.glob(File.join(root, 'guides/**/index.html')).map { |p| p.delete_prefix(root + '/') }
+pages = ['index.html', 'privacy/index.html', 'footage-analysis/index.html'] + Dir.glob(File.join(root, 'guides/**/index.html')).map { |p| p.delete_prefix(root + '/') }
 errors = []
 pages.each do |page|
   document = Nokogiri::HTML(File.read(File.join(root, page)))

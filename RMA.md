@@ -8,7 +8,7 @@ stylesheet: "/assets/css/concept-three.css"
 additional_stylesheet: "/assets/css/concept-five.css"
 page_stylesheet: "/assets/css/analysis-service.css"
 theme_color: "#071013"
-permalink: /video-motion-analysis-service/
+permalink: /footage-analysis/
 ---
 
 **Reflex Flight** is a specialised video processing programme designed to significantly reduce the time required to analyse any bat infrared (IR) or thermal footage. The programme creates a series of timestamped JPEG images. Each image summarises all movement detected within a 15-second segment of video, helping you quickly identify when and where bat activity occurs. The Reflex Flight web app is now live at [app.reflexcameras.co.uk](https://app.reflexcameras.co.uk), and the Windows desktop app will follow shortly.
