@@ -10,8 +10,8 @@ page_stylesheet: "/assets/css/analysis-service.css"
 theme_color: "#071013"
 permalink: /footage-analysis/
 # Windows desktop app: files are in the reflexcameras-downloads bucket. Replace them in place and update the version and checksum here with each release.
-desktop_version: "1.1.2"
-desktop_sha256: "6d8b5e589f13f913ef2c32428ed856db69ba6b54594b85bcd814c34f9d7f85f2"
+desktop_version: "1.1.3"
+desktop_sha256: "94e566b1102deb91b7ae69d31ff5bc3ecfa2bd751e2ffe45a3a0f7722faac886"
 desktop_download_base: "https://storage.googleapis.com/reflexcameras-downloads/desktop"
 ---
 
@@ -326,4 +326,4 @@ Only do this for a copy of ReflexFlight.exe downloaded from this page.
 
 ### Terms and privacy
 
-Use of the desktop app is covered by the [Terms](https://app.reflexcameras.co.uk/terms) (section 3a) and the [Privacy Notice](https://app.reflexcameras.co.uk/privacy). For anything else, [contact Reflex Cameras]({{ '/#contact' | relative_url }}).
+Use of the desktop app is covered by the [Terms](https://app.reflexcameras.co.uk/terms) (section 3a) and the [Privacy Notice](https://app.reflexcameras.co.uk/privacy). The licences for third-party software included in the app are on the [Licences](https://app.reflexcameras.co.uk/licences) page. For anything else, [contact Reflex Cameras]({{ '/#contact' | relative_url }}).
