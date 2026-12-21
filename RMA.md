@@ -96,25 +96,6 @@ The processing highlights a trail of motion corresponding to a bat emerging from
   </div>
 </div>
 
-<div class="analysis-media-grid">
-  <div class="analysis-media-card">
-    <p><strong>Thermal Video 2 - Nightfox DV2</strong></p>
-    <video controls preload="none" poster="/assets/images/rma/ANTThermalEmergence-poster.png" width="1280" height="720" playsinline>
-      <source src="/assets/images/rma/ANTThermalEmergence.mp4?v=20261009-faststart-2" type="video/mp4">
-    </video>
-  </div>
-
-  <div class="analysis-media-card">
-    <p><strong>Summary Image - Nightfox DV2</strong></p>
-    <img src="/assets/images/rma/ANTThermalEmergence.jpg" alt="Thermal Bat Motion Summary" width="100%">
-  </div>
-
-  <div class="analysis-media-card analysis-media-card--wide">
-    <p><strong>Flight Paths - Nightfox DV2</strong></p>
-    <img src="/assets/images/rma/flight-paths/ANTThermalEmergence.jpg" alt="Flight paths drawn by Reflex Flight" width="100%" loading="lazy">
-  </div>
-</div>
-
 #### Example 2: Infra-red Camera Detection
 
 Bat emergence events from various buildings, several are difficult to see within the video but clearly displayed in the summary images. Bushes and clouds are moving in the field of view on several images but the bat emergence events are clear, this demonstrates the system’s high motion sensitivity and ability to distinguish between environmental movement and bat activity.
