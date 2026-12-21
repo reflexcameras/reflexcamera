@@ -320,9 +320,7 @@ The app isn't code-signed yet, so the first time you open it Windows SmartScreen
   <li><span>Select <strong>Run anyway</strong>.</span></li>
 </ol>
 
-Only do this for a copy of ReflexFlight.exe downloaded from this page.
-
-To triple check your download is genuine, the SHA-256 checksum of ReflexFlight.exe should be `{{ page.desktop_sha256 }}`{:.analysis-hash}.
+Only do this for a copy of ReflexFlight.exe downloaded from this page. The SHA-256 checksum of the current official ReflexFlight.exe is `{{ page.desktop_sha256 }}`{:.analysis-hash}.
 
 ### Terms and privacy
 
