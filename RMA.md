@@ -295,7 +295,6 @@ The Reflex Flight desktop app processes video on your own Windows PC, so nothing
 <div class="analysis-download">
   <p class="field-code">VERSION {{ page.desktop_version }} / WINDOWS 10 OR 11, 64-BIT</p>
   <a class="analysis-download__button" href="{{ page.desktop_download_base }}/ReflexFlight.exe">Download ReflexFlight.exe <span aria-hidden="true">↓</span></a>
-  <p class="analysis-download__checksum"><span>SHA-256</span> <code>{{ page.desktop_sha256 }}</code></p>
 </div>
 
 ### What you need
@@ -323,6 +322,8 @@ The app isn't code-signed yet, so the first time you open it Windows SmartScreen
 </ol>
 
 Only do this for a copy of ReflexFlight.exe downloaded from this page.
+
+To check your download is genuine, its SHA-256 checksum should be `{{ page.desktop_sha256 }}`{:.analysis-hash}. In Windows PowerShell, run `Get-FileHash ReflexFlight.exe` in the folder you saved it to and compare the result.
 
 ### Terms and privacy
 

@@ -431,26 +431,6 @@
   transform: translateY(-2px);
 }
 
-.analysis-page .analysis-download__checksum {
-  margin: 22px 0 0;
-  padding-top: 14px;
-  border-top: 1px solid rgba(255, 255, 255, 0.13);
-  font-size: 0.9rem;
-  line-height: 1.6;
-}
-
-.analysis-page .analysis-download__checksum span {
-  margin-right: 8px;
-  color: var(--dim);
-  font: 800 0.68rem/1.4 ui-monospace, SFMono-Regular, Menlo, monospace;
-  letter-spacing: 0.1em;
-}
-
-.analysis-page .analysis-download__checksum code {
-  color: #f4f7f4;
-  font-size: 0.78rem;
-  overflow-wrap: anywhere;
-}
 
 .analysis-page .analysis-article > table {
   width: 100%;
@@ -486,6 +466,12 @@
 .analysis-page .analysis-article > p code,
 .analysis-page .analysis-article > ul code {
   font-size: 0.88em;
+  white-space: nowrap;
+}
+
+.analysis-page .analysis-article code.analysis-hash {
+  white-space: normal;
+  overflow-wrap: anywhere;
 }
 
 @media (max-width: 680px) {
