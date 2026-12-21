@@ -9,10 +9,10 @@ additional_stylesheet: "/assets/css/concept-five.css"
 page_stylesheet: "/assets/css/analysis-service.css"
 theme_color: "#071013"
 permalink: /footage-analysis/
-# Windows desktop app: update the version and checksum with each Release.
+# Windows desktop app: files are in the reflexcameras-downloads bucket. Replace them in place and update the version and checksum here with each release.
 desktop_version: "1.1.2"
 desktop_sha256: "6d8b5e589f13f913ef2c32428ed856db69ba6b54594b85bcd814c34f9d7f85f2"
-desktop_download_base: "https://github.com/reflexcameras/reflexcamera/releases/latest/download"
+desktop_download_base: "https://storage.googleapis.com/reflexcameras-downloads/desktop"
 ---
 
 **Reflex Flight** is a specialised video processing programme designed to significantly reduce the time required to analyse any bat infrared (IR) or thermal footage. The programme creates a series of timestamped JPEG images. Each image summarises all movement detected within a 15-second segment of video, helping you quickly identify when and where bat activity occurs. The Reflex Flight web app is now live at [app.reflexcameras.co.uk](https://app.reflexcameras.co.uk), and you can [download the Windows desktop app](#windows-desktop-app) to process footage on your own PC.
