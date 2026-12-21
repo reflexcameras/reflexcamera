@@ -9,8 +9,7 @@ additional_stylesheet: "/assets/css/concept-five.css"
 page_stylesheet: "/assets/css/analysis-service.css"
 theme_color: "#071013"
 permalink: /footage-analysis/
-# Windows desktop app: files are in the reflexcameras-downloads bucket. Replace them in place and update the version and checksum here with each release.
-desktop_version: "1.1.3"
+# Windows desktop app: files are in the reflexcameras-downloads bucket. Replace them in place and update the checksum here with each release.
 desktop_sha256: "94e566b1102deb91b7ae69d31ff5bc3ecfa2bd751e2ffe45a3a0f7722faac886"
 desktop_download_base: "https://storage.googleapis.com/reflexcameras-downloads/desktop"
 ---
@@ -293,7 +292,7 @@ They are deleted automatically 3 days after upload, and your results ZIP is avai
 The Reflex Flight desktop app processes video on your own Windows PC, so nothing is uploaded. That suits large volumes of footage and long review sessions. It uses the same detection, the same settings and the same results viewer as the web app.
 
 <div class="analysis-download">
-  <p class="field-code">VERSION {{ page.desktop_version }} / WINDOWS 10 OR 11, 64-BIT</p>
+  <p class="field-code">WINDOWS 10 OR 11, 64-BIT</p>
   <a class="analysis-download__button" href="{{ page.desktop_download_base }}/ReflexFlight.exe">Download ReflexFlight.exe <span aria-hidden="true">↓</span></a>
 </div>
 
@@ -323,7 +322,7 @@ The app isn't code-signed yet, so the first time you open it Windows SmartScreen
 
 Only do this for a copy of ReflexFlight.exe downloaded from this page.
 
-To check your download is genuine, its SHA-256 checksum should be `{{ page.desktop_sha256 }}`{:.analysis-hash}. In Windows PowerShell, run `Get-FileHash ReflexFlight.exe` in the folder you saved it to and compare the result.
+To triple check your download is genuine, the SHA-256 checksum of ReflexFlight.exe should be `{{ page.desktop_sha256 }}`{:.analysis-hash}.
 
 ### Terms and privacy
 
