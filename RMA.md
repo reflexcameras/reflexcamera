@@ -1,7 +1,7 @@
 ---
 layout: minimal-rma
 title: "Reflex Flight | Bat survey video analysis"
-description: "The Reflex Flight web app is now live at app.reflexcameras.co.uk. Process infrared and thermal bat footage into timestamped summary images that make important activity fast to find and verify, for £8 per hour of footage. Windows desktop app to follow shortly."
+description: "Reflex Flight turns infrared and thermal bat footage into timestamped summary images that make important activity fast to find and verify. Use the web app at app.reflexcameras.co.uk for £8 per hour of footage, or download the Windows desktop app from £250 a year."
 body_class: "concept-three concept-four concept-five concept-six analysis-page"
 concept: 6
 stylesheet: "/assets/css/concept-three.css"
@@ -9,9 +9,13 @@ additional_stylesheet: "/assets/css/concept-five.css"
 page_stylesheet: "/assets/css/analysis-service.css"
 theme_color: "#071013"
 permalink: /footage-analysis/
+# Windows desktop app: update the version and checksum with each Release.
+desktop_version: "1.1.2"
+desktop_sha256: "6d8b5e589f13f913ef2c32428ed856db69ba6b54594b85bcd814c34f9d7f85f2"
+desktop_download_base: "https://github.com/reflexcameras/reflexcamera/releases/latest/download"
 ---
 
-**Reflex Flight** is a specialised video processing programme designed to significantly reduce the time required to analyse any bat infrared (IR) or thermal footage. The programme creates a series of timestamped JPEG images. Each image summarises all movement detected within a 15-second segment of video, helping you quickly identify when and where bat activity occurs. The Reflex Flight web app is now live at [app.reflexcameras.co.uk](https://app.reflexcameras.co.uk), and the Windows desktop app will follow shortly.
+**Reflex Flight** is a specialised video processing programme designed to significantly reduce the time required to analyse any bat infrared (IR) or thermal footage. The programme creates a series of timestamped JPEG images. Each image summarises all movement detected within a 15-second segment of video, helping you quickly identify when and where bat activity occurs. The Reflex Flight web app is now live at [app.reflexcameras.co.uk](https://app.reflexcameras.co.uk), and you can [download the Windows desktop app](#windows-desktop-app) to process footage on your own PC.
 
 ### Significant Time Savings
 
@@ -36,8 +40,8 @@ The timestamped JPEG images correspond directly to the original video, allowing 
 
 ### Pricing
 
-* **Web app — live now** — £8 per hour of footage processed. Upload your videos and run the analysis online at [app.reflexcameras.co.uk](https://app.reflexcameras.co.uk).
-* **Windows desktop app — coming soon** — £250 a year for one computer or £800 a year for five computers. Process footage locally without uploading your videos.
+* **Web app** — £8 per hour of footage processed. Upload your videos and run the analysis online at [app.reflexcameras.co.uk](https://app.reflexcameras.co.uk).
+* **Windows desktop app** — £250 a year for one computer or £800 a year for five computers. Process footage on your own PC without uploading your videos. [Download the desktop app](#windows-desktop-app).
 
 ### Example Results
 
@@ -163,10 +167,53 @@ This demonstrates the system’s high motion sensitivity and ability to distingu
 
 ![Moth Motion Summary](/assets/images/rma/moth.png) -->
 
+## Windows desktop app
+
+The Reflex Flight desktop app processes video on your own Windows PC, so nothing is uploaded. That suits large volumes of footage and long review sessions. It uses the same detection, the same settings and the same results viewer as the web app.
+
+<div class="analysis-download">
+  <p class="field-code">VERSION {{ page.desktop_version }} / WINDOWS 10 OR 11, 64-BIT</p>
+  <a class="analysis-download__button" href="{{ page.desktop_download_base }}/ReflexFlight.exe">Download ReflexFlight.exe <span aria-hidden="true">↓</span></a>
+  <p class="analysis-download__notices">Licences and notices:
+    <a href="{{ page.desktop_download_base }}/THIRD-PARTY-NOTICES.txt">Third-party notices</a> ·
+    <a href="{{ page.desktop_download_base }}/FFMPEG-LICENSE.txt">FFmpeg licence</a> ·
+    <a href="{{ page.desktop_download_base }}/FFMPEG-README.txt">FFmpeg readme</a>
+  </p>
+  <p class="analysis-download__checksum"><span>SHA-256</span> <code>{{ page.desktop_sha256 }}</code></p>
+</div>
+
+### What you need
+
+* Windows 10 or 11, 64-bit.
+* The Microsoft Edge WebView2 runtime, which comes with Windows 10 and 11.
+* No installer: Reflex Flight is a single program. Double-click ReflexFlight.exe to run it.
+
+### Free trial and licences
+
+Start a free trial by signing in at [app.reflexcameras.co.uk](https://app.reflexcameras.co.uk). The trial covers 20 minutes of video. Trial minutes are counted online, so you need an internet connection while processing.
+
+After the trial, the app needs a licence key. Licences are managed at [app.reflexcameras.co.uk](https://app.reflexcameras.co.uk).
+
+### If Windows shows a warning
+
+The app isn't code-signed yet, so the first time you open it Windows SmartScreen may show "Windows protected your PC". To continue:
+
+<ol class="structured-numbered-list">
+  <li><span>Select <strong>More info</strong>.</span></li>
+  <li><span>Check that the app name is <strong>ReflexFlight.exe</strong>.</span></li>
+  <li><span>Select <strong>Run anyway</strong>.</span></li>
+</ol>
+
+Only do this for a copy of ReflexFlight.exe downloaded from this page.
+
+### Terms and privacy
+
+Use of the desktop app is covered by the [Terms](https://app.reflexcameras.co.uk/terms) (section 3a) and the [Privacy Notice](https://app.reflexcameras.co.uk/privacy). For anything else, [contact us]({{ '/#contact' | relative_url }}).
+
 ## How the service works
 
 <ol class="structured-numbered-list">
-  <li><span><strong>Choose how to process your footage.</strong> Upload your videos to the <a href="https://app.reflexcameras.co.uk">web app</a> and pay by the hour of footage. When the Windows desktop app is released, you will also be able to process videos locally with an annual subscription.</span></li>
+  <li><span><strong>Choose how to process your footage.</strong> Upload your videos to the <a href="https://app.reflexcameras.co.uk">web app</a> and pay by the hour of footage, or <a href="#windows-desktop-app">download the Windows desktop app</a> and process them on your own PC with an annual subscription.</span></li>
   <li><span><strong>Set up motion detection.</strong> Select the area of the image to analyse, adjust the sensitivity and start processing.</span></li>
   <li><span><strong>Review the summaries.</strong> Scan the timestamped images for movement around potential roosts. For a second view, run Flight Paths to see routes and directions of travel.</span></li>
   <li><span><strong>Verify each event.</strong> Use the timestamp to replay the relevant section of the original video and confirm what you saw.</span></li>
@@ -212,7 +259,7 @@ It has consistently demonstrated reliable detection of bat movements, including 
 
 **How much does a two-hour survey cost to process?**
 
-Two hours of footage cost £16 to process in the web app. With the Windows desktop app (coming soon), processing will be included in your annual subscription.
+Two hours of footage cost £16 to process in the web app. With the Windows desktop app, processing is included in your annual subscription.
 
 **What resolution should I record in?**
 
