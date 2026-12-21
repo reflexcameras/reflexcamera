@@ -73,19 +73,6 @@
   line-height: 1.65;
 }
 
-.analysis-page .analysis-hero__intro a {
-  display: inline-flex;
-  align-items: center;
-  gap: 24px;
-  margin-top: 30px;
-  padding-bottom: 6px;
-  border-bottom: 2px solid var(--cyan);
-  color: #f4f7f4;
-  font: 850 0.74rem/1.3 ui-monospace, SFMono-Regular, Menlo, monospace;
-  letter-spacing: 0.08em;
-  text-decoration: none;
-  text-transform: uppercase;
-}
 
 .analysis-page .analysis-status {
   display: inline-flex;
@@ -120,28 +107,22 @@
   100% { box-shadow: 0 0 0 0 rgba(88, 190, 210, 0); }
 }
 
-.analysis-page .analysis-hero__actions {
-  display: flex;
-  flex-wrap: wrap;
+.analysis-page .analysis-button {
+  display: inline-flex;
   align-items: center;
-  gap: 18px 32px;
-  margin-top: 30px;
-}
-
-.analysis-page .analysis-hero__intro .analysis-hero__actions a {
-  margin-top: 0;
-}
-
-.analysis-page .analysis-hero__intro a.analysis-button {
+  gap: 24px;
   padding: 15px 22px;
-  border: 0;
   background: var(--heat);
   color: #071013;
+  font: 850 0.74rem/1.3 ui-monospace, SFMono-Regular, Menlo, monospace;
+  letter-spacing: 0.08em;
+  text-decoration: none;
+  text-transform: uppercase;
   transition: background 160ms ease, transform 160ms ease;
 }
 
-.analysis-page .analysis-hero__intro a.analysis-button:hover,
-.analysis-page .analysis-hero__intro a.analysis-button:focus-visible {
+.analysis-page .analysis-button:hover,
+.analysis-page .analysis-button:focus-visible {
   background: #f4f7f4;
   transform: translateY(-2px);
 }
@@ -165,14 +146,6 @@
   color: var(--cyan);
 }
 
-.analysis-page .analysis-facts div.is-live {
-  box-shadow: inset 0 3px 0 var(--cyan);
-}
-
-.analysis-page .analysis-facts div.is-soon dd {
-  opacity: 0.6;
-}
-
 .analysis-page .analysis-facts {
   display: grid;
   grid-column: 1 / -1;
@@ -183,6 +156,8 @@
 }
 
 .analysis-page .analysis-facts div {
+  display: flex;
+  flex-direction: column;
   min-width: 0;
   padding: 22px clamp(18px, 3vw, 34px);
   background: #0b181c;
@@ -209,6 +184,21 @@
   margin-top: 14px;
 }
 
+.analysis-page .analysis-facts dd.analysis-facts__trial {
+  margin-top: 20px;
+  color: var(--cyan);
+  font: 800 0.72rem/1.4 ui-monospace, SFMono-Regular, Menlo, monospace;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.analysis-page .analysis-facts dd.analysis-facts__action {
+  margin-top: auto;
+  padding-top: 26px;
+  font-size: 1rem;
+  letter-spacing: 0;
+}
+
 .analysis-page .analysis-facts dd span {
   display: block;
   margin-top: 7px;
@@ -217,6 +207,13 @@
   font-size: clamp(0.76rem, 1.1vw, 1rem);
   font-weight: 700;
   letter-spacing: 0;
+}
+
+.analysis-page .analysis-facts .analysis-button span {
+  display: inline;
+  margin: 0;
+  color: inherit;
+  font: inherit;
 }
 
 .analysis-page .analysis-layout {
@@ -455,11 +452,58 @@
   overflow-wrap: anywhere;
 }
 
+.analysis-page .analysis-article > table {
+  width: 100%;
+  margin: 22px 0 34px;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
+.analysis-page .analysis-article > table th,
+.analysis-page .analysis-article > table td {
+  padding: 13px 16px 13px 0;
+  border-top: 1px solid #b7c1bd;
+  text-align: left;
+  vertical-align: top;
+}
+
+.analysis-page .analysis-article > table thead th {
+  border-top: 0;
+  color: #071013;
+  font: 850 0.72rem/1.4 ui-monospace, SFMono-Regular, Menlo, monospace;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.analysis-page .analysis-article > table tbody th,
+.analysis-page .analysis-article > table tbody td:first-child {
+  color: #071013;
+  font-weight: 700;
+}
+
+.analysis-page .analysis-article > table code,
+.analysis-page .analysis-article > p code,
+.analysis-page .analysis-article > ul code {
+  font-size: 0.88em;
+}
+
+@media (max-width: 680px) {
+  .analysis-page .analysis-article > table {
+    display: block;
+    overflow-x: auto;
+  }
+}
+
 .analysis-page .analysis-media-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 14px;
   margin: 22px 0 34px;
+}
+
+.analysis-page .analysis-media-card--wide {
+  grid-column: 1 / -1;
 }
 
 .analysis-page .analysis-media-card {
@@ -680,10 +724,6 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .analysis-page .analysis-hero__intro a {
-    scroll-behavior: auto;
-  }
-
   .analysis-page .analysis-status__dot {
     animation: none;
   }
