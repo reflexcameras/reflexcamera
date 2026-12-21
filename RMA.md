@@ -167,49 +167,6 @@ This demonstrates the system’s high motion sensitivity and ability to distingu
 
 ![Moth Motion Summary](/assets/images/rma/moth.png) -->
 
-## Windows desktop app
-
-The Reflex Flight desktop app processes video on your own Windows PC, so nothing is uploaded. That suits large volumes of footage and long review sessions. It uses the same detection, the same settings and the same results viewer as the web app.
-
-<div class="analysis-download">
-  <p class="field-code">VERSION {{ page.desktop_version }} / WINDOWS 10 OR 11, 64-BIT</p>
-  <a class="analysis-download__button" href="{{ page.desktop_download_base }}/ReflexFlight.exe">Download ReflexFlight.exe <span aria-hidden="true">↓</span></a>
-  <p class="analysis-download__notices">Licences and notices:
-    <a href="{{ page.desktop_download_base }}/THIRD-PARTY-NOTICES.txt">Third-party notices</a> ·
-    <a href="{{ page.desktop_download_base }}/FFMPEG-LICENSE.txt">FFmpeg licence</a> ·
-    <a href="{{ page.desktop_download_base }}/FFMPEG-README.txt">FFmpeg readme</a>
-  </p>
-  <p class="analysis-download__checksum"><span>SHA-256</span> <code>{{ page.desktop_sha256 }}</code></p>
-</div>
-
-### What you need
-
-* Windows 10 or 11, 64-bit.
-* The Microsoft Edge WebView2 runtime, which comes with Windows 10 and 11.
-* No installer: Reflex Flight is a single program. Double-click ReflexFlight.exe to run it.
-
-### Free trial and licences
-
-Start a free trial by signing in at [app.reflexcameras.co.uk](https://app.reflexcameras.co.uk). The trial covers 20 minutes of video. Trial minutes are counted online, so you need an internet connection while processing.
-
-After the trial, the app needs a licence key. Licences are managed at [app.reflexcameras.co.uk](https://app.reflexcameras.co.uk).
-
-### If Windows shows a warning
-
-The app isn't code-signed yet, so the first time you open it Windows SmartScreen may show "Windows protected your PC". To continue:
-
-<ol class="structured-numbered-list">
-  <li><span>Select <strong>More info</strong>.</span></li>
-  <li><span>Check that the app name is <strong>ReflexFlight.exe</strong>.</span></li>
-  <li><span>Select <strong>Run anyway</strong>.</span></li>
-</ol>
-
-Only do this for a copy of ReflexFlight.exe downloaded from this page.
-
-### Terms and privacy
-
-Use of the desktop app is covered by the [Terms](https://app.reflexcameras.co.uk/terms) (section 3a) and the [Privacy Notice](https://app.reflexcameras.co.uk/privacy). For anything else, [contact us]({{ '/#contact' | relative_url }}).
-
 ## How the service works
 
 <ol class="structured-numbered-list">
@@ -266,3 +223,41 @@ Two hours of footage cost £16 to process in the web app. With the Windows deskt
 Standard-resolution video is sufficient for accurate analysis - there is no requirement to record in high resolutions like 4K unless you specifically need that level of detail for your own review purposes.
 
 Proper **lighting** and **camera positioning** are far more important factors, as they have a greater influence on the clarity and usefulness of the recorded footage.
+
+## Windows desktop app
+
+The Reflex Flight desktop app processes video on your own Windows PC, so nothing is uploaded. That suits large volumes of footage and long review sessions. It uses the same detection, the same settings and the same results viewer as the web app.
+
+<div class="analysis-download">
+  <p class="field-code">VERSION {{ page.desktop_version }} / WINDOWS 10 OR 11, 64-BIT</p>
+  <a class="analysis-download__button" href="{{ page.desktop_download_base }}/ReflexFlight.exe">Download ReflexFlight.exe <span aria-hidden="true">↓</span></a>
+  <p class="analysis-download__checksum"><span>SHA-256</span> <code>{{ page.desktop_sha256 }}</code></p>
+</div>
+
+### What you need
+
+* Windows 10 or 11, 64-bit.
+* The Microsoft Edge WebView2 runtime, which comes with Windows 10 and 11.
+* No installer: Reflex Flight is a single program. Double-click ReflexFlight.exe to run it.
+
+### Free trial and licences
+
+Using the results viewer is free. To process video, start a free trial by signing in with your Google account at [app.reflexcameras.co.uk](https://app.reflexcameras.co.uk). The trial covers 20 minutes of video. Trial minutes are counted online, so you need an internet connection while processing.
+
+After the trial, the app needs a licence key. Licences are managed at [app.reflexcameras.co.uk](https://app.reflexcameras.co.uk).
+
+### If Windows shows a warning
+
+The app isn't code-signed yet, so the first time you open it Windows SmartScreen may show "Windows protected your PC". To continue:
+
+<ol class="structured-numbered-list">
+  <li><span>Select <strong>More info</strong>.</span></li>
+  <li><span>Check that the app name is <strong>ReflexFlight.exe</strong>.</span></li>
+  <li><span>Select <strong>Run anyway</strong>.</span></li>
+</ol>
+
+Only do this for a copy of ReflexFlight.exe downloaded from this page.
+
+### Terms and privacy
+
+Use of the desktop app is covered by the [Terms](https://app.reflexcameras.co.uk/terms) (section 3a) and the [Privacy Notice](https://app.reflexcameras.co.uk/privacy). For anything else, [contact us]({{ '/#contact' | relative_url }}).

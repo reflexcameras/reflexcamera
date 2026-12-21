@@ -295,6 +295,10 @@
   text-transform: uppercase;
 }
 
+.analysis-page .analysis-toc__app + .analysis-toc__app {
+  margin-top: 8px;
+}
+
 .analysis-page .analysis-toc__app:hover,
 .analysis-page .analysis-toc__app:focus-visible {
   background: #f4f7f4;
@@ -302,15 +306,19 @@
 
 .analysis-page .analysis-article {
   min-width: 0;
+  max-width: 900px;
   color: #3d4c4e;
 }
 
 .analysis-page .analysis-article > p,
 .analysis-page .analysis-article > ol,
 .analysis-page .analysis-article > ul {
-  max-width: 850px;
   font-size: 1.02rem;
   line-height: 1.72;
+}
+
+.analysis-page .analysis-article > p {
+  max-width: 850px;
 }
 
 .analysis-page .analysis-article > p:first-child {
@@ -328,8 +336,8 @@
 }
 
 .analysis-page .analysis-article > h2 {
-  margin: clamp(86px, 11vw, 150px) 0 32px;
-  padding-top: clamp(80px, 10vw, 135px);
+  margin: clamp(72px, 9vw, 112px) 0 32px;
+  padding-top: clamp(32px, 4vw, 48px);
   border-top: 1px solid #9eaaa7;
   color: #071013;
   font-size: clamp(2.9rem, 6vw, 6.8rem);
@@ -340,7 +348,6 @@
 }
 
 .analysis-page .analysis-article > h3 {
-  max-width: 900px;
   margin: 58px 0 18px;
   padding-top: 24px;
   border-top: 1px solid #aeb9b5;
@@ -350,6 +357,10 @@
   letter-spacing: -0.035em;
   scroll-margin-top: var(--field-header-offset, 120px);
   text-transform: uppercase;
+}
+
+.analysis-page .analysis-article > h2 + h3 {
+  margin-top: 40px;
 }
 
 .analysis-page .analysis-article > h4 {
@@ -386,8 +397,12 @@
   border-bottom: 1px solid #b7c1bd;
 }
 
+/* The next heading's own line closes the list. */
+.analysis-page .analysis-article > ul:has(+ h2, + h3) li:last-child {
+  border-bottom: 0;
+}
+
 .analysis-page .analysis-download {
-  max-width: 850px;
   margin: 30px 0 40px;
   padding: clamp(24px, 4vw, 40px);
   background: #071013;
@@ -419,21 +434,12 @@
   transform: translateY(-2px);
 }
 
-.analysis-page .analysis-download__notices,
 .analysis-page .analysis-download__checksum {
   margin: 22px 0 0;
-  font-size: 0.9rem;
-  line-height: 1.6;
-}
-
-.analysis-page .analysis-article .analysis-download__notices a {
-  color: #f4f7f4;
-}
-
-.analysis-page .analysis-download__checksum {
-  margin-top: 14px;
   padding-top: 14px;
   border-top: 1px solid rgba(255, 255, 255, 0.13);
+  font-size: 0.9rem;
+  line-height: 1.6;
 }
 
 .analysis-page .analysis-download__checksum span {
