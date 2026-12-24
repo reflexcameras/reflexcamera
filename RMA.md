@@ -1,7 +1,7 @@
 ---
 layout: minimal-rma
 title: "Reflex Flight | Bat survey video analysis"
-description: "Reflex Flight turns infrared and thermal bat footage into timestamped summary images that make important activity fast to find and verify. Use the web app at app.reflexcameras.co.uk for £8 + VAT per hour of footage, or download the Windows desktop app from £250 a year."
+description: "Reflex Flight turns infrared and thermal bat footage into timestamped summary images that make important activity fast to find and verify. Use the web app at app.reflexcameras.co.uk for £8 + VAT per hour of footage, or download the Windows desktop app from £200 + VAT a year."
 body_class: "concept-three concept-four concept-five concept-six analysis-page"
 concept: 6
 stylesheet: "/assets/css/concept-three.css"
@@ -50,7 +50,7 @@ The web app and the desktop app use the same detection, the same settings and th
 
 | | Web app | Desktop app |
 |---|---|---|
-| Price | £8 + VAT per hour of footage, paid with credits (1 credit = 1 minute of video) | £250 a year for one computer, or £800 a year for five computers |
+| Price | £8 + VAT per hour of footage, paid with credits (1 credit = 1 minute of video) | £200 + VAT a year for one computer, or £800 + VAT a year for five computers |
 | Free trial | 2 hours of video for new accounts | A further 2 hours of video, separate from the web app trial |
 | Where it runs | In the cloud. You upload your videos. | On your own Windows PC. Nothing is uploaded. |
 | Results | A ZIP file to download, available for 48 hours | Saved in a folder beside your videos |
