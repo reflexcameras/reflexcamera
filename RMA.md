@@ -51,7 +51,7 @@ The web app and the desktop app use the same detection, the same settings and th
 | | Web app | Desktop app |
 |---|---|---|
 | Price | £8 + VAT per hour of footage, paid with credits (1 credit = 1 minute of video) | £250 a year for one computer, or £800 a year for five computers |
-| Free trial | 20 free minutes for new accounts | 2 hours of video |
+| Free trial | 2 hours of video for new accounts | A further 2 hours of video, separate from the web app trial |
 | Where it runs | In the cloud. You upload your videos. | On your own Windows PC. Nothing is uploaded. |
 | Results | A ZIP file to download, available for 48 hours | Saved in a folder beside your videos |
 | Watching video in the viewer | Up to a viewing allowance per job, for 48 hours | No limit, it plays your own copies of the videos |
@@ -304,7 +304,7 @@ The Reflex Flight desktop app processes video on your own Windows PC, so nothing
 
 ### Free trial and licences
 
-Using the results viewer is free. To process video, start a free trial by signing in with your Google account at [app.reflexcameras.co.uk](https://app.reflexcameras.co.uk). The trial covers 2 hours of video. Trial minutes are counted online, so you need an internet connection while processing.
+Using the results viewer is free. To process video, start a free trial by signing in with your Google account at [app.reflexcameras.co.uk](https://app.reflexcameras.co.uk). The trial covers 2 hours of video, separate from and in addition to the 2 free hours on the web app. Trial minutes are counted online, so you need an internet connection while processing.
 
 After the trial, the app needs a licence key. Licences are managed at [app.reflexcameras.co.uk](https://app.reflexcameras.co.uk). A key works on one PC at a time: deactivate it in the app to move it to another PC. The app needs to go online at least once every 14 days to check the licence.
 
