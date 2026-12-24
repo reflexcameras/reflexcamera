@@ -10,7 +10,7 @@ page_stylesheet: "/assets/css/analysis-service.css"
 theme_color: "#071013"
 permalink: /footage-analysis/
 # Windows desktop app: files are in the reflexcameras-downloads bucket. Replace them in place and update the checksum here with each release.
-desktop_sha256: "94e566b1102deb91b7ae69d31ff5bc3ecfa2bd751e2ffe45a3a0f7722faac886"
+desktop_sha256: "be9a97748ecad357d4add950db6d1924b5d3186e8cac351c456e88581049b236"
 desktop_download_base: "https://storage.googleapis.com/reflexcameras-downloads/desktop"
 ---
 
@@ -51,7 +51,7 @@ The web app and the desktop app use the same detection, the same settings and th
 | | Web app | Desktop app |
 |---|---|---|
 | Price | £8 + VAT per hour of footage, paid with credits (1 credit = 1 minute of video) | £250 a year for one computer, or £800 a year for five computers |
-| Free trial | 20 free minutes for new accounts | 20 minutes of video |
+| Free trial | 20 free minutes for new accounts | 2 hours of video |
 | Where it runs | In the cloud. You upload your videos. | On your own Windows PC. Nothing is uploaded. |
 | Results | A ZIP file to download, available for 48 hours | Saved in a folder beside your videos |
 | Watching video in the viewer | Up to a viewing allowance per job, for 48 hours | No limit, it plays your own copies of the videos |
@@ -304,7 +304,7 @@ The Reflex Flight desktop app processes video on your own Windows PC, so nothing
 
 ### Free trial and licences
 
-Using the results viewer is free. To process video, start a free trial by signing in with your Google account at [app.reflexcameras.co.uk](https://app.reflexcameras.co.uk). The trial covers 20 minutes of video. Trial minutes are counted online, so you need an internet connection while processing.
+Using the results viewer is free. To process video, start a free trial by signing in with your Google account at [app.reflexcameras.co.uk](https://app.reflexcameras.co.uk). The trial covers 2 hours of video. Trial minutes are counted online, so you need an internet connection while processing.
 
 After the trial, the app needs a licence key. Licences are managed at [app.reflexcameras.co.uk](https://app.reflexcameras.co.uk). A key works on one PC at a time: deactivate it in the app to move it to another PC. The app needs to go online at least once every 14 days to check the licence.
 
